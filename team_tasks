@@ -1,0 +1,8 @@
+git init
+git add .
+git commit -m Initial commit
+branch -M main
+git remote add origin https://github.com/codecat101/team_tasks.git
+git push -u origin main
+>> team_tasks
+
