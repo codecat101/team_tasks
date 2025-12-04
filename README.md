@@ -1,9 +1,7 @@
 # Team Dashboard Project
----
 이 프로젝트는 3명의 팀원이 Streamlit 기반 대시보드를 협업하여 개발하는 예시 프로젝트입니다. 각 팀원은 독립적인 모듈을 담당하며, 공통 데이터(team_data.json)와 공용 함수(helpers.py)를 기반으로 기능을 구성합니다.
 
 ## 📁 프로젝트 구조
----
 team-dashboard/
 
 app.py — 메인 앱 (팀원 1 담당)
